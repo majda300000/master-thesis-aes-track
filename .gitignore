@@ -1,0 +1,54 @@
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Test and local output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+
+# Generated logs and analysis artifacts
+*.log
+*.aux
+*.nav
+*.out
+*.snm
+*.toc
+*.vrb
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.bbl
+*.blg
+
+# Editors and local environment
+.vscode/
+.idea/
+.DS_Store
+
+# Local build/run output
+out/
+logs/
+experiments/
+visualisation/
+thesis/
+misc/
+
+# Generated PDFs or presentation artifacts not needed in the repo root
+*.pdf
+*.tex
+*.bib
+*.html
+*.svg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.zip
+*.tar
+*.tar.gz
+*.xz
+*.gz

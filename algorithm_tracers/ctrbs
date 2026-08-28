@@ -1,0 +1,190 @@
+$ python aes_ctr_binary.py 2>&1 \
+| grep -oP "(?<=\(')[^']+(?='\))" \
+| awk '{
+    if ($0 == "\r" || $0 == "\n" || $0 == "\\r" || $0 == "\\n") {
+        printf "\n"
+    } else {
+        printf "%s", $0
+    }
+}'
+
+
+^[[D
+
+
+
+rk[ 0]: c0ccc33c
+
+rk[ 1]: f003f03c
+
+rk[ 2]: cf0cfcc3
+
+rk[ 3]: c0cc0033
+
+rk[ 4]: 333303cc
+
+rk[ 5]: c0f00c0f
+
+rk[ 6]: 3f0c33fc
+
+rk[ 7]: f00cccc0
+
+rk[ 8]: fff0fccf
+
+rk[ 9]: c0033f30
+
+rk[10]: 0c0f30fc
+
+rk[11]: 000fff3c
+
+rk[12]: 3cc3fcf0
+
+rk[13]: ff3f0ff3
+
+rk[14]: 330fc330
+
+rk[15]: c0f00fff
+
+rk[16]: 33c0300c
+
+rk[17]: cc3000f3
+
+rk[18]: c33f0cfc
+
+rk[19]: 00f3cccf
+
+rk[20]: 3003303f
+
+rk[21]: 3333f3c3
+
+rk[22]: f03f300c
+
+rk[23]: ccf33f00
+
+rk[24]: 3cff3ff0
+
+rk[25]: 3c0ccc0f
+
+rk[26]: cfffc3fc
+
+rk[27]: 003c0ff3
+
+rk[28]: c0033f33
+
+rk[29]: c33c3c03
+
+rk[30]: 0cff0cc3
+
+rk[31]: c30fff33
+
+rk[32]: cfccccc0
+
+rk[33]: fcc33cc0
+
+rk[34]: 3fff30fc
+
+rk[35]: 00cf0c3c
+
+rk[36]: ff03ccc3
+
+rk[37]: fccf3003
+
+rk[38]: 3c00c330
+
+rk[39]: cfc0000f
+
+rk[40]: 0c0f0fff
+
+rk[41]: 03300333
+
+rk[42]: 00000c03
+
+rk[43]: fff3f0cf
+
+rk[44]: ccfc0ffc
+
+rk[45]: cf0cc0fc
+
+rk[46]: 03cc300c
+
+rk[47]: c033cc3f
+
+rk[48]: f00c0c33
+
+rk[49]: 30f3cf0f
+
+rk[50]: cccc3c30
+
+rk[51]: ccc3c00c
+
+rk[52]: 0fcff3cf
+
+rk[53]: f30f0030
+
+rk[54]: 303cf3c3
+
+rk[55]: 330f3c00
+
+rk[56]: 3ff0f0c3
+
+rk[57]: f3f03f3f
+
+rk[58]: 3c3c030c
+
+rk[59]: 0ffc00f0
+
+rk[60]: 0cf3c30c
+
+rk[61]: c3f300c0
+
+rk[62]: f3030f30
+
+rk[63]: 0fc0fccc
+
+rk[64]: ccc0c003
+
+rk[65]: f0f30000
+
+rk[66]: fc03303c
+
+rk[67]: f3cf00c0
+
+rk[68]: f0c303f0
+
+rk[69]: 03c30000
+
+rk[70]: f030c00c
+
+rk[71]: 3f33fc3c
+
+rk[72]: f0ffff03
+
+rk[73]: 0c0f3333
+
+rk[74]: 03cf0cfc
+
+rk[75]: c30cff00
+
+rk[76]: 3f03033f
+
+rk[77]: 03030000
+
+rk[78]: f3f3cc3c
+
+rk[79]: fff00303
+
+rk[80]: c0333303
+
+rk[81]: c3c00ff0
+
+rk[82]: cf3fc3fc
+
+rk[83]: fcf0cc00
+
+rk[84]: cc03fccc
+
+rk[85]: 03fcff00
+
+rk[86]: 0ff0c3fc
+
+rk[87]: 00f33030
